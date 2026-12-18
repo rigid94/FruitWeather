@@ -22,12 +22,12 @@ Outside the US the forecast comes from Open-Meteo, and Radar and Alerts say they
 Places are typed in (a US ZIP code or town, or a city anywhere) and kept only in the app's settings on the console.
 No IP location. US places are looked up in tables built into the app; a search outside the US asks Open-Meteo's
 geocoding service for the name. The weather servers receive the coordinates of your first place to answer. The app's
-log never holds a place's name or coordinates. Requests carry the User-Agent `FruitWeather/0.1 (FruitBasket phone app)`.
+log never holds a place's name or coordinates. Requests carry the User-Agent `FruitWeather/0.1.1 (FruitBasket phone app)`.
 
 ## Credits
 
 - Data from the [National Weather Service](https://www.weather.gov/). Not affiliated with or endorsed by it.
-- Outside the US, [weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0); place names from GeoNames.
+- Outside the US, [weather data by Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0), used under its free non-commercial terms (this app is free, with no ads or accounts); place names from GeoNames.
 - US places, ZIP codes and map lines: US Census Bureau (public domain).
 - BearSSL (MIT), stb_image (public domain), DejaVu Sans (font, Bitstream Vera licence).
 

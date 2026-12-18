@@ -28,7 +28,7 @@ TABS = [('Now', 'now'), ('Forecast', 'forecast'), ('Radar', 'radar'), ('Alerts',
 _icon = look.icon
 look.icon = lambda kind: art.tab(kind) if kind in ('now', 'forecast', 'radar', 'alerts') else _icon(kind)
 
-app = App(name='FruitWeather', slug='fruitweather', glyph='APP_ICON_MAP_SMALL', icon=os.path.join(HERE, 'icon.png'), version='0.1', author='rigid94',
+app = App(name='FruitWeather', slug='fruitweather', glyph='APP_ICON_MAP_SMALL', icon=os.path.join(HERE, 'icon.png'), version='0.1.1', author='rigid94',
           description='Forecast, rain radar and storm alerts from the National Weather Service. Unofficial.',
           parents={4: 0, 5: 0, 6: 3}, **look.app_args(len(TABS)))
 

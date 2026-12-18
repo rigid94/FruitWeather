@@ -427,7 +427,7 @@ static void paint_radar(void) {
         snprintf(t, sizeof t, "%s   (%d of %d)%s", a, pos, have, frame_at == nframes - 1 ? "  latest" : "");
     } else snprintf(t, sizeof t, "Loading the radar...");
     phone_text(0, t);
-    phone_text(4, "The last hour of rain and snow. Green is light, yellow and red are heavy. Left and Right change the zoom. Radar: NWS.");
+    phone_text(4, "The last hour of rain and snow. Blue is light, then green, yellow and red for heavy. Left and Right change the zoom. Radar: NWS.");
 }
 static void paint_alerts(void) {
     char t[300], sub[255], c[48]; int n = 0;

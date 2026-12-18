@@ -4,7 +4,7 @@
 #include <stddef.h>
 #include "net/net.h"
 
-#define FETCH_AGENT "FruitWeather/0.1 (FruitBasket phone app)"
+#define FETCH_AGENT "FruitWeather/0.1.1 (FruitBasket phone app)"
 #define FETCH_MAX_WIRE (2u << 20)
 #define FETCH_MAX_BODY (4u << 20)   // the hourly forecast is about 170 KB unpacked
 // 0: the server answered: *status, *body (malloc'd, 0-terminated, the caller frees) and *len. < 0: NET_E*, nothing to
