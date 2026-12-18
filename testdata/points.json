@@ -1,0 +1,112 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "s": "https://schema.org/",
+            "geo": "http://www.opengis.net/ont/geosparql#",
+            "unit": "http://codes.wmo.int/common/unit/",
+            "@vocab": "https://api.weather.gov/ontology#",
+            "geometry": {
+                "@id": "s:GeoCoordinates",
+                "@type": "geo:wktLiteral"
+            },
+            "city": "s:addressLocality",
+            "state": "s:addressRegion",
+            "distance": {
+                "@id": "s:Distance",
+                "@type": "s:QuantitativeValue"
+            },
+            "bearing": {
+                "@type": "s:QuantitativeValue"
+            },
+            "value": {
+                "@id": "s:value"
+            },
+            "unitCode": {
+                "@id": "s:unitCode",
+                "@type": "@id"
+            },
+            "forecastOffice": {
+                "@type": "@id"
+            },
+            "forecastGridData": {
+                "@type": "@id"
+            },
+            "publicZone": {
+                "@type": "@id"
+            },
+            "county": {
+                "@type": "@id"
+            }
+        }
+    ],
+    "id": "https://api.weather.gov/points/39.0489,-95.678",
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -95.678,
+            39.0489
+        ]
+    },
+    "properties": {
+        "@id": "https://api.weather.gov/points/39.0489,-95.678",
+        "@type": "wx:Point",
+        "cwa": "TOP",
+        "type": "land",
+        "forecastOffice": "https://api.weather.gov/offices/TOP",
+        "gridId": "TOP",
+        "gridX": 81,
+        "gridY": 48,
+        "forecast": "https://api.weather.gov/gridpoints/TOP/81,48/forecast",
+        "forecastHourly": "https://api.weather.gov/gridpoints/TOP/81,48/forecast/hourly",
+        "forecastGridData": "https://api.weather.gov/gridpoints/TOP/81,48",
+        "observationStations": "https://api.weather.gov/gridpoints/TOP/81,48/stations",
+        "relativeLocation": {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -95.6961908,
+                    39.0346734
+                ]
+            },
+            "properties": {
+                "city": "Topeka",
+                "state": "KS",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 0
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 0
+                }
+            }
+        },
+        "forecastZone": "https://api.weather.gov/zones/forecast/KSZ039",
+        "county": "https://api.weather.gov/zones/county/KSC177",
+        "fireWeatherZone": "https://api.weather.gov/zones/fire/KSZ039",
+        "timeZone": "America/Chicago",
+        "radarStation": "KTWX",
+        "astronomicalData": {
+            "sunrise": "2026-12-16T07:35:16-06:00",
+            "sunset": "2026-12-16T17:01:36-06:00",
+            "transit": "2026-12-16T12:18:26-06:00",
+            "civilTwilightBegin": "2026-12-16T07:05:22-06:00",
+            "civilTwilightEnd": "2026-12-16T17:31:30-06:00",
+            "nauticalTwilightBegin": "2026-12-16T06:31:49-06:00",
+            "nauticalTwilightEnd": "2026-12-16T18:05:03-06:00",
+            "astronomicalTwilightBegin": "2026-12-16T05:59:18-06:00",
+            "astronomicalTwilightEnd": "2026-12-16T18:37:35-06:00"
+        },
+        "nwr": {
+            "transmitter": "WXK91",
+            "sameCode": "020177",
+            "areaBroadcast": "https://api.weather.gov/radio/WXK91/broadcast",
+            "pointBroadcast": "https://api.weather.gov/points/39.0489,-95.678/radio"
+        }
+    }
+}

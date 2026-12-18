@@ -1,0 +1,887 @@
+[
+{
+"id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"type": "Feature",
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-81.08,
+28.71
+],
+[
+-80.87,
+29.05
+],
+[
+-80.85,
+29
+],
+[
+-80.83,
+28.99
+],
+[
+-80.81,
+28.97
+],
+[
+-80.8,
+28.94
+],
+[
+-80.79,
+28.92
+],
+[
+-80.73,
+28.83
+],
+[
+-80.98,
+28.65
+],
+[
+-81.08,
+28.71
+]
+]
+]
+},
+"properties": {
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"@type": "wx:Alert",
+"id": "urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"areaDesc": "Brevard, FL; Seminole, FL; Volusia, FL",
+"geocode": {
+"SAME": [
+"012009",
+"012117",
+"012127"
+],
+"UGC": [
+"FLC009",
+"FLC117",
+"FLC127"
+]
+},
+"affectedZones": [
+"https://api.weather.gov/zones/county/FLC009",
+"https://api.weather.gov/zones/county/FLC117",
+"https://api.weather.gov/zones/county/FLC127"
+],
+"references": [],
+"sent": "2026-12-14T14:40:00-05:00",
+"effective": "2026-12-14T14:40:00-05:00",
+"onset": "2026-12-14T14:40:00-05:00",
+"expires": "2026-12-14T15:15:00-05:00",
+"ends": "2026-12-14T15:15:00-05:00",
+"status": "Actual",
+"messageType": "Alert",
+"category": "Met",
+"severity": "Extreme",
+"certainty": "Observed",
+"urgency": "Immediate",
+"event": "Tornado Warning",
+"sender": "w-nws.webmaster@noaa.gov",
+"senderName": "NWS Melbourne FL",
+"headline": "Tornado Warning issued December 14 at 2:40PM EST until December 14 at 3:15PM EST by NWS Melbourne FL",
+"description": "TORMLB\n\nThe National Weather Service in Melbourne has issued a\n\n* Tornado Warning for...\nNorthwestern Brevard County in east central Florida...\nNortheastern Seminole County in east central Florida...\nSoutheastern Volusia County in east central Florida...\n\n* Until 315 PM EST.\n\n* At 240 PM EST, a severe thunderstorm capable of producing a tornado\nwas located 6 miles south of Maytown, or 8 miles east of Geneva,\nmoving northeast at 40 mph.\n\nHAZARD...Tornado.\n\nSOURCE...Radar indicated rotation.\n\nIMPACT...Flying debris will be dangerous to those caught without\nshelter. Mobile homes will be damaged or destroyed. Damage\nto roofs, windows and vehicles will occur. Tree damage is\nlikely.\n\n* Locations impacted include...\nEdgewater, Oak Hill, Scottsmoor, Maytown, Apollo Beach, Bethune\nBeach, Aurantia, Shiloh, Eldora and Turtle Mound.",
+"instruction": "Move to an interior room on the lowest floor of a well-built building\naway from windows. If you are outdoors, in a mobile home, or in a\nvehicle, move to the closest substantial shelter and protect yourself\nfrom flying debris.",
+"response": "Shelter",
+"note": null,
+"parameters": {
+"AWIPSidentifier": [
+"TORMLB"
+],
+"WMOidentifier": [
+"WFUS52 KMLB 141940"
+],
+"eventMotionDescription": [
+"2026-12-14T19:40:00-00:00...storm...215DEG...34KT...28.73,-80.99"
+],
+"maxHailSize": [
+"0.00"
+],
+"tornadoDetection": [
+"RADAR INDICATED"
+],
+"BLOCKCHANNEL": [
+"EAS",
+"NWEM"
+],
+"EAS-ORG": [
+"WXR"
+],
+"VTEC": [
+"/O.NEW.KMLB.TO.W.0008.261214T1940Z-261214T2015Z/"
+],
+"eventEndingTime": [
+"2026-12-14T15:15:00-05:00"
+],
+"WEAHandling": [
+"Imminent Threat"
+],
+"CMAMtext": [
+"NWS: TORNADO WARNING in this area til 3:15 PM EST. Take shelter now. Check media."
+],
+"CMAMlongtext": [
+"National Weather Service: TORNADO WARNING in this area until 3:15 PM EST. Take shelter now in a basement or an interior room on the lowest floor of a sturdy building. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris. Check media."
+]
+},
+"scope": "Public",
+"code": "IPAWSv1.0",
+"language": "en-US",
+"web": "http://www.weather.gov",
+"eventCode": {
+"SAME": [
+"TOR"
+],
+"NationalWeatherService": [
+"TOW"
+]
+},
+"replacedBy": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e78019209da982b2bdd11a2bdfffff88a38711d1.001.1",
+"replacedAt": "2026-12-14T15:10:00-05:00"
+}
+},
+{
+"id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.002.1",
+"type": "Feature",
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-81.01,
+28.81
+],
+[
+-80.87,
+29.05
+],
+[
+-80.86,
+29.03
+],
+[
+-80.85,
+29
+],
+[
+-80.84,
+29
+],
+[
+-80.81,
+28.97
+],
+[
+-80.8,
+28.94
+],
+[
+-80.79,
+28.92
+],
+[
+-80.73,
+28.83
+],
+[
+-80.94,
+28.71
+],
+[
+-81.01,
+28.81
+]
+]
+]
+},
+"properties": {
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.002.1",
+"@type": "wx:Alert",
+"id": "urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.002.1",
+"areaDesc": "Brevard, FL; Volusia, FL",
+"geocode": {
+"SAME": [
+"012009",
+"012127"
+],
+"UGC": [
+"FLC009",
+"FLC127"
+]
+},
+"affectedZones": [
+"https://api.weather.gov/zones/county/FLC009",
+"https://api.weather.gov/zones/county/FLC127"
+],
+"references": [
+{
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"identifier": "urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"sender": "w-nws.webmaster@noaa.gov",
+"sent": "2026-12-14T14:40:00-05:00"
+}
+],
+"sent": "2026-12-14T14:50:00-05:00",
+"effective": "2026-12-14T14:50:00-05:00",
+"onset": "2026-12-14T14:50:00-05:00",
+"expires": "2026-12-14T15:15:00-05:00",
+"ends": "2026-12-14T15:15:00-05:00",
+"status": "Actual",
+"messageType": "Update",
+"category": "Met",
+"severity": "Extreme",
+"certainty": "Observed",
+"urgency": "Immediate",
+"event": "Tornado Warning",
+"sender": "w-nws.webmaster@noaa.gov",
+"senderName": "NWS Melbourne FL",
+"headline": "Tornado Warning issued December 14 at 2:50PM EST until December 14 at 3:15PM EST by NWS Melbourne FL",
+"description": "At 250 PM EST, a severe thunderstorm capable of producing a tornado\nwas located over Maytown, or near Scottsmoor, moving northeast at 40\nmph.\n\nHAZARD...Tornado.\n\nSOURCE...Radar indicated rotation.\n\nIMPACT...Flying debris will be dangerous to those caught without\nshelter. Mobile homes will be damaged or destroyed. Damage\nto roofs, windows and vehicles will occur. Tree damage is\nlikely.\n\nLocations impacted include...\nEdgewater, Oak Hill, Scottsmoor, Apollo Beach, Maytown, Bethune\nBeach, Eldora, Turtle Mound and Shiloh.",
+"instruction": "Move to an interior room on the lowest floor of a well-built building\naway from windows. If you are outdoors, in a mobile home, or in a\nvehicle, move to the closest substantial shelter and protect yourself\nfrom flying debris.",
+"response": "Shelter",
+"note": null,
+"parameters": {
+"AWIPSidentifier": [
+"SVSMLB"
+],
+"WMOidentifier": [
+"WWUS52 KMLB 141950"
+],
+"NWSheadline": [
+"TORNADO WARNING REMAINS IN EFFECT UNTIL 315 PM EST FOR NORTHWESTERN BREVARD AND SOUTHEASTERN VOLUSIA COUNTIES"
+],
+"eventMotionDescription": [
+"2026-12-14T19:40:00-00:00...storm...216DEG...33KT...28.72,-80.98"
+],
+"maxHailSize": [
+"0.00"
+],
+"tornadoDetection": [
+"RADAR INDICATED"
+],
+"BLOCKCHANNEL": [
+"EAS",
+"NWEM",
+"CMAS"
+],
+"EAS-ORG": [
+"WXR"
+],
+"VTEC": [
+"/O.CON.KMLB.TO.W.0008.000000T0000Z-261214T2015Z/"
+],
+"eventEndingTime": [
+"2026-12-14T15:15:00-05:00"
+]
+},
+"scope": "Public",
+"code": "IPAWSv1.0",
+"language": "en-US",
+"web": "http://www.weather.gov",
+"eventCode": {
+"SAME": [
+"SVS"
+],
+"NationalWeatherService": [
+"TOW"
+]
+},
+"replacedBy": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e78019209da982b2bdd11a2bdfffff88a38711d1.001.1",
+"replacedAt": "2026-12-14T15:10:00-05:00"
+}
+},
+{
+"id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.001.1",
+"type": "Feature",
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-81.01,
+28.81
+],
+[
+-80.87,
+29.05
+],
+[
+-80.86,
+29.03
+],
+[
+-80.85,
+29
+],
+[
+-80.84,
+29
+],
+[
+-80.81,
+28.97
+],
+[
+-80.8,
+28.94
+],
+[
+-80.79,
+28.92
+],
+[
+-80.73,
+28.83
+],
+[
+-80.94,
+28.71
+],
+[
+-81.01,
+28.81
+]
+]
+]
+},
+"properties": {
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.001.1",
+"@type": "wx:Alert",
+"id": "urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.001.1",
+"areaDesc": "Seminole, FL",
+"geocode": {
+"SAME": [
+"012117"
+],
+"UGC": [
+"FLC117"
+]
+},
+"affectedZones": [
+"https://api.weather.gov/zones/county/FLC117"
+],
+"references": [
+{
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"identifier": "urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"sender": "w-nws.webmaster@noaa.gov",
+"sent": "2026-12-14T14:40:00-05:00"
+}
+],
+"sent": "2026-12-14T14:50:00-05:00",
+"effective": "2026-12-14T14:50:00-05:00",
+"onset": "2026-12-14T14:50:00-05:00",
+"expires": "2026-12-14T15:05:32-05:00",
+"ends": "2026-12-14T15:15:00-05:00",
+"status": "Actual",
+"messageType": "Cancel",
+"category": "Met",
+"severity": "Minor",
+"certainty": "Observed",
+"urgency": "Past",
+"event": "Tornado Warning",
+"sender": "w-nws.webmaster@noaa.gov",
+"senderName": "NWS Melbourne FL",
+"headline": "The Tornado Warning has been cancelled.",
+"description": "The Tornado Warning has been cancelled and is no longer in effect.",
+"instruction": null,
+"response": "AllClear",
+"note": null,
+"parameters": {
+"AWIPSidentifier": [
+"SVSMLB"
+],
+"WMOidentifier": [
+"WWUS52 KMLB 141950"
+],
+"NWSheadline": [
+"TORNADO WARNING IS CANCELLED FOR NORTHEASTERN SEMINOLE COUNTY"
+],
+"eventMotionDescription": [
+"2026-12-14T19:40:00-00:00...storm...215DEG...34KT...28.73,-80.99"
+],
+"BLOCKCHANNEL": [
+"EAS",
+"NWEM",
+"CMAS"
+],
+"EAS-ORG": [
+"WXR"
+],
+"VTEC": [
+"/O.CAN.KMLB.TO.W.0008.000000T0000Z-261214T2015Z/"
+],
+"eventEndingTime": [
+"2026-12-14T15:15:00-05:00"
+]
+},
+"scope": "Public",
+"code": "IPAWSv1.0",
+"language": "en-US",
+"web": "http://www.weather.gov",
+"eventCode": {
+"SAME": [
+"SVS"
+],
+"NationalWeatherService": [
+"TOW"
+]
+}
+}
+},
+{
+"id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.66aa165a702e35353082aa481a73a71beb0c0cc7.002.1",
+"type": "Feature",
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-80.92,
+28.9
+],
+[
+-80.86,
+29.03
+],
+[
+-80.86,
+29.02
+],
+[
+-80.85,
+29
+],
+[
+-80.84,
+29
+],
+[
+-80.81,
+28.97
+],
+[
+-80.8,
+28.94
+],
+[
+-80.79,
+28.92
+],
+[
+-80.73,
+28.83
+],
+[
+-80.86,
+28.8
+],
+[
+-80.92,
+28.9
+]
+]
+]
+},
+"properties": {
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.66aa165a702e35353082aa481a73a71beb0c0cc7.002.1",
+"@type": "wx:Alert",
+"id": "urn:oid:2.49.0.1.840.0.66aa165a702e35353082aa481a73a71beb0c0cc7.002.1",
+"areaDesc": "Volusia, FL",
+"geocode": {
+"SAME": [
+"012127"
+],
+"UGC": [
+"FLC127"
+]
+},
+"affectedZones": [
+"https://api.weather.gov/zones/county/FLC127"
+],
+"references": [
+{
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"identifier": "urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"sender": "w-nws.webmaster@noaa.gov",
+"sent": "2026-12-14T14:40:00-05:00"
+},
+{
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.002.1",
+"identifier": "urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.002.1",
+"sender": "w-nws.webmaster@noaa.gov",
+"sent": "2026-12-14T14:50:00-05:00"
+}
+],
+"sent": "2026-12-14T15:02:00-05:00",
+"effective": "2026-12-14T15:02:00-05:00",
+"onset": "2026-12-14T15:02:00-05:00",
+"expires": "2026-12-14T15:15:00-05:00",
+"ends": "2026-12-14T15:15:00-05:00",
+"status": "Actual",
+"messageType": "Update",
+"category": "Met",
+"severity": "Extreme",
+"certainty": "Observed",
+"urgency": "Immediate",
+"event": "Tornado Warning",
+"sender": "w-nws.webmaster@noaa.gov",
+"senderName": "NWS Melbourne FL",
+"headline": "Tornado Warning issued December 14 at 3:02PM EST until December 14 at 3:15PM EST by NWS Melbourne FL",
+"description": "At 302 PM EST, a severe thunderstorm capable of producing a tornado\nwas located over Oak Hill, moving northeast at 40 mph.\n\nHAZARD...Tornado.\n\nSOURCE...Radar indicated rotation.\n\nIMPACT...Flying debris will be dangerous to those caught without\nshelter. Mobile homes will be damaged or destroyed. Damage\nto roofs, windows and vehicles will occur. Tree damage is\nlikely.\n\nLocations impacted include...\nOak Hill, Apollo Beach, Bethune Beach, Eldora and Turtle Mound.",
+"instruction": "Move to an interior room on the lowest floor of a well-built building\naway from windows. If you are outdoors, in a mobile home, or in a\nvehicle, move to the closest substantial shelter and protect yourself\nfrom flying debris.",
+"response": "Shelter",
+"note": null,
+"parameters": {
+"AWIPSidentifier": [
+"SVSMLB"
+],
+"WMOidentifier": [
+"WWUS52 KMLB 142002"
+],
+"NWSheadline": [
+"TORNADO WARNING REMAINS IN EFFECT UNTIL 315 PM EST FOR EAST CENTRAL VOLUSIA COUNTY"
+],
+"eventMotionDescription": [
+"2026-12-14T19:50:00-00:00...storm...216DEG...33KT...28.79,-80.92"
+],
+"maxHailSize": [
+"0.00"
+],
+"tornadoDetection": [
+"RADAR INDICATED"
+],
+"BLOCKCHANNEL": [
+"EAS",
+"NWEM",
+"CMAS"
+],
+"EAS-ORG": [
+"WXR"
+],
+"VTEC": [
+"/O.CON.KMLB.TO.W.0008.000000T0000Z-261214T2015Z/"
+],
+"eventEndingTime": [
+"2026-12-14T15:15:00-05:00"
+]
+},
+"scope": "Public",
+"code": "IPAWSv1.0",
+"language": "en-US",
+"web": "http://www.weather.gov",
+"eventCode": {
+"SAME": [
+"SVS"
+],
+"NationalWeatherService": [
+"TOW"
+]
+},
+"replacedBy": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e78019209da982b2bdd11a2bdfffff88a38711d1.001.1",
+"replacedAt": "2026-12-14T15:10:00-05:00"
+}
+},
+{
+"id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.66aa165a702e35353082aa481a73a71beb0c0cc7.001.1",
+"type": "Feature",
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-80.92,
+28.9
+],
+[
+-80.86,
+29.03
+],
+[
+-80.86,
+29.02
+],
+[
+-80.85,
+29
+],
+[
+-80.84,
+29
+],
+[
+-80.81,
+28.97
+],
+[
+-80.8,
+28.94
+],
+[
+-80.79,
+28.92
+],
+[
+-80.73,
+28.83
+],
+[
+-80.86,
+28.8
+],
+[
+-80.92,
+28.9
+]
+]
+]
+},
+"properties": {
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.66aa165a702e35353082aa481a73a71beb0c0cc7.001.1",
+"@type": "wx:Alert",
+"id": "urn:oid:2.49.0.1.840.0.66aa165a702e35353082aa481a73a71beb0c0cc7.001.1",
+"areaDesc": "Brevard, FL",
+"geocode": {
+"SAME": [
+"012009"
+],
+"UGC": [
+"FLC009"
+]
+},
+"affectedZones": [
+"https://api.weather.gov/zones/county/FLC009"
+],
+"references": [
+{
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"identifier": "urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"sender": "w-nws.webmaster@noaa.gov",
+"sent": "2026-12-14T14:40:00-05:00"
+},
+{
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.002.1",
+"identifier": "urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.002.1",
+"sender": "w-nws.webmaster@noaa.gov",
+"sent": "2026-12-14T14:50:00-05:00"
+}
+],
+"sent": "2026-12-14T15:02:00-05:00",
+"effective": "2026-12-14T15:02:00-05:00",
+"onset": "2026-12-14T15:02:00-05:00",
+"expires": "2026-12-14T15:17:08-05:00",
+"ends": "2026-12-14T15:15:00-05:00",
+"status": "Actual",
+"messageType": "Cancel",
+"category": "Met",
+"severity": "Minor",
+"certainty": "Observed",
+"urgency": "Past",
+"event": "Tornado Warning",
+"sender": "w-nws.webmaster@noaa.gov",
+"senderName": "NWS Melbourne FL",
+"headline": "The Tornado Warning has been cancelled.",
+"description": "The Tornado Warning has been cancelled and is no longer in effect.",
+"instruction": null,
+"response": "AllClear",
+"note": null,
+"parameters": {
+"AWIPSidentifier": [
+"SVSMLB"
+],
+"WMOidentifier": [
+"WWUS52 KMLB 142002"
+],
+"NWSheadline": [
+"TORNADO WARNING IS CANCELLED FOR NORTHWESTERN BREVARD COUNTY"
+],
+"eventMotionDescription": [
+"2026-12-14T19:50:00-00:00...storm...216DEG...33KT...28.79,-80.92"
+],
+"BLOCKCHANNEL": [
+"EAS",
+"NWEM",
+"CMAS"
+],
+"EAS-ORG": [
+"WXR"
+],
+"VTEC": [
+"/O.CAN.KMLB.TO.W.0008.000000T0000Z-261214T2015Z/"
+],
+"eventEndingTime": [
+"2026-12-14T15:15:00-05:00"
+]
+},
+"scope": "Public",
+"code": "IPAWSv1.0",
+"language": "en-US",
+"web": "http://www.weather.gov",
+"eventCode": {
+"SAME": [
+"SVS"
+],
+"NationalWeatherService": [
+"TOW"
+]
+}
+}
+},
+{
+"id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e78019209da982b2bdd11a2bdfffff88a38711d1.001.1",
+"type": "Feature",
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+-80.92,
+28.9
+],
+[
+-80.86,
+29.03
+],
+[
+-80.86,
+29.02
+],
+[
+-80.85,
+29
+],
+[
+-80.84,
+29
+],
+[
+-80.81,
+28.97
+],
+[
+-80.8,
+28.94
+],
+[
+-80.79,
+28.92
+],
+[
+-80.73,
+28.83
+],
+[
+-80.86,
+28.8
+],
+[
+-80.92,
+28.9
+]
+]
+]
+},
+"properties": {
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e78019209da982b2bdd11a2bdfffff88a38711d1.001.1",
+"@type": "wx:Alert",
+"id": "urn:oid:2.49.0.1.840.0.e78019209da982b2bdd11a2bdfffff88a38711d1.001.1",
+"areaDesc": "Volusia, FL",
+"geocode": {
+"SAME": [
+"012127"
+],
+"UGC": [
+"FLC127"
+]
+},
+"affectedZones": [
+"https://api.weather.gov/zones/county/FLC127"
+],
+"references": [
+{
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"identifier": "urn:oid:2.49.0.1.840.0.1c894a60d82fdfcf76cda1f17261c6d2adb989e5.001.1",
+"sender": "w-nws.webmaster@noaa.gov",
+"sent": "2026-12-14T14:40:00-05:00"
+},
+{
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.002.1",
+"identifier": "urn:oid:2.49.0.1.840.0.1bbca442bb5841ebb00ae76833b57568015dcd7e.002.1",
+"sender": "w-nws.webmaster@noaa.gov",
+"sent": "2026-12-14T14:50:00-05:00"
+},
+{
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.66aa165a702e35353082aa481a73a71beb0c0cc7.002.1",
+"identifier": "urn:oid:2.49.0.1.840.0.66aa165a702e35353082aa481a73a71beb0c0cc7.002.1",
+"sender": "w-nws.webmaster@noaa.gov",
+"sent": "2026-12-14T15:02:00-05:00"
+}
+],
+"sent": "2026-12-14T15:10:00-05:00",
+"effective": "2026-12-14T15:10:00-05:00",
+"onset": "2026-12-14T15:10:00-05:00",
+"expires": "2026-12-14T15:20:00-05:00",
+"ends": "2026-12-14T15:15:00-05:00",
+"status": "Actual",
+"messageType": "Update",
+"category": "Met",
+"severity": "Extreme",
+"certainty": "Observed",
+"urgency": "Immediate",
+"event": "Tornado Warning",
+"sender": "w-nws.webmaster@noaa.gov",
+"senderName": "NWS Melbourne FL",
+"headline": "Tornado Warning issued December 14 at 3:10PM EST until December 14 at 3:15PM EST by NWS Melbourne FL",
+"description": "The storm which prompted the warning has moved out of the area.\nTherefore, the warning will be allowed to expire.\n\nA Tornado Watch remains in effect until 700 PM EST Monday for a\nportion of east central Florida.",
+"instruction": null,
+"response": "Shelter",
+"note": null,
+"parameters": {
+"AWIPSidentifier": [
+"SVSMLB"
+],
+"WMOidentifier": [
+"WWUS52 KMLB 142010"
+],
+"NWSheadline": [
+"TORNADO WARNING WILL EXPIRE AT 315 PM EST FOR EAST CENTRAL VOLUSIA COUNTY"
+],
+"eventMotionDescription": [
+"2026-12-14T20:02:00-00:00...storm...216DEG...33KT...28.88,-80.84"
+],
+"BLOCKCHANNEL": [
+"EAS",
+"NWEM",
+"CMAS"
+],
+"EAS-ORG": [
+"WXR"
+],
+"VTEC": [
+"/O.EXP.KMLB.TO.W.0008.000000T0000Z-261214T2015Z/"
+],
+"eventEndingTime": [
+"2026-12-14T15:15:00-05:00"
+]
+},
+"scope": "Public",
+"code": "IPAWSv1.0",
+"language": "en-US",
+"web": "http://www.weather.gov",
+"eventCode": {
+"SAME": [
+"SVS"
+],
+"NationalWeatherService": [
+"TOW"
+]
+}
+}
+}
+]

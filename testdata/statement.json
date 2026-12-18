@@ -1,0 +1,93 @@
+[
+{
+"id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b9b6d40480e3b78969271298e91bd4f1d7bf6f5b.001.1",
+"type": "Feature",
+"geometry": null,
+"properties": {
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b9b6d40480e3b78969271298e91bd4f1d7bf6f5b.001.1",
+"@type": "wx:Alert",
+"id": "urn:oid:2.49.0.1.840.0.b9b6d40480e3b78969271298e91bd4f1d7bf6f5b.001.1",
+"areaDesc": "Fulton; Tazewell; McLean; De Witt; Piatt; Champaign; Vermilion",
+"geocode": {
+"SAME": [
+"017057",
+"017179",
+"017113",
+"017039",
+"017147",
+"017019",
+"017183"
+],
+"UGC": [
+"ILZ036",
+"ILZ037",
+"ILZ038",
+"ILZ043",
+"ILZ044",
+"ILZ045",
+"ILZ046"
+]
+},
+"affectedZones": [
+"https://api.weather.gov/zones/forecast/ILZ036",
+"https://api.weather.gov/zones/forecast/ILZ037",
+"https://api.weather.gov/zones/forecast/ILZ038",
+"https://api.weather.gov/zones/forecast/ILZ043",
+"https://api.weather.gov/zones/forecast/ILZ044",
+"https://api.weather.gov/zones/forecast/ILZ045",
+"https://api.weather.gov/zones/forecast/ILZ046"
+],
+"references": [],
+"sent": "2026-12-17T03:01:00-06:00",
+"effective": "2026-12-17T03:01:00-06:00",
+"onset": "2026-12-17T03:01:00-06:00",
+"expires": "2026-12-17T08:00:00-06:00",
+"ends": null,
+"status": "Actual",
+"messageType": "Alert",
+"category": "Met",
+"severity": "Moderate",
+"certainty": "Observed",
+"urgency": "Expected",
+"event": "Special Weather Statement",
+"sender": "w-nws.webmaster@noaa.gov",
+"senderName": "NWS Lincoln IL",
+"headline": "Special Weather Statement issued December 17 at 3:01AM CST by NWS Lincoln IL",
+"description": "A period of very light freezing rain is likely along a line from\nCanton...to Bloomington...to Champaign...to Danville early this\nmorning. A thin glaze of ice may develop on bridges, overpasses, and\nuntreated roadways. If traveling in these areas for the morning\ncommute, use extra caution and reduce your speed.",
+"instruction": null,
+"response": "Execute",
+"note": null,
+"parameters": {
+"AWIPSidentifier": [
+"SPSILX"
+],
+"WMOidentifier": [
+"WWUS83 KILX 170901"
+],
+"NWSheadline": [
+"LIGHT FREEZING RAIN POSSIBLE EARLY THIS MORNING"
+],
+"BLOCKCHANNEL": [
+"EAS",
+"NWEM",
+"CMAS"
+],
+"EAS-ORG": [
+"WXR"
+]
+},
+"scope": "Public",
+"code": "IPAWSv1.0",
+"language": "en-US",
+"web": "http://www.weather.gov",
+"eventCode": {
+"SAME": [
+"SPS"
+],
+"NationalWeatherService": [
+"SPS"
+]
+}
+}
+}
+]

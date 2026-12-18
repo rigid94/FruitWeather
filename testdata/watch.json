@@ -1,0 +1,86 @@
+[
+{
+"id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a0847158a5b76e572fb1c8462237b081ae6f724.002.1",
+"type": "Feature",
+"geometry": null,
+"properties": {
+"@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a0847158a5b76e572fb1c8462237b081ae6f724.002.1",
+"@type": "wx:Alert",
+"id": "urn:oid:2.49.0.1.840.0.3a0847158a5b76e572fb1c8462237b081ae6f724.002.1",
+"areaDesc": "Biscayne Bay; Coastal waters from Jupiter Inlet to Deerfield Beach FL out 20 NM; Coastal waters from Deerfield Beach to Ocean Reef FL out 20 NM",
+"geocode": {
+"SAME": [
+"075630",
+"075650",
+"075651"
+],
+"UGC": [
+"AMZ630",
+"AMZ650",
+"AMZ651"
+]
+},
+"affectedZones": [
+"https://api.weather.gov/zones/forecast/AMZ630",
+"https://api.weather.gov/zones/forecast/AMZ650",
+"https://api.weather.gov/zones/forecast/AMZ651"
+],
+"references": [],
+"sent": "2026-12-14T23:00:00-05:00",
+"effective": "2026-12-14T23:00:00-05:00",
+"onset": "2026-12-14T23:00:00-05:00",
+"expires": "2026-12-15T03:00:00-05:00",
+"ends": "2026-12-15T03:00:00-05:00",
+"status": "Actual",
+"messageType": "Alert",
+"category": "Met",
+"severity": "Extreme",
+"certainty": "Possible",
+"urgency": "Future",
+"event": "Tornado Watch",
+"sender": "w-nws.webmaster@noaa.gov",
+"senderName": "NWS Miami FL",
+"headline": "Tornado Watch issued December 14 at 11:00PM EST until December 15 at 3:00AM EST by NWS Miami FL",
+"description": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 729 IN\nEFFECT UNTIL 3 AM EST TUESDAY FOR THE FOLLOWING AREAS\n\nTHIS WATCH INCLUDES THE FOLLOWING ADJACENT COASTAL WATERS\n\nBISCAYNE BAY\nCOASTAL WATERS FROM JUPITER INLET TO DEERFIELD BEACH FL OUT 20 NM\nCOASTAL WATERS FROM DEERFIELD BEACH TO OCEAN REEF FL OUT 20 NM",
+"instruction": null,
+"response": "Monitor",
+"note": null,
+"parameters": {
+"AWIPSidentifier": [
+"WCNMFL"
+],
+"WMOidentifier": [
+"WWUS62 KMFL 150400"
+],
+"BLOCKCHANNEL": [
+"EAS",
+"NWEM",
+"CMAS"
+],
+"EAS-ORG": [
+"WXR"
+],
+"VTEC": [
+"/O.NEW.KMFL.TO.A.0729.261215T0400Z-261215T0800Z/"
+],
+"eventEndingTime": [
+"2026-12-15T03:00:00-05:00"
+]
+},
+"scope": "Public",
+"code": "IPAWSv1.0",
+"language": "en-US",
+"web": "http://www.weather.gov",
+"eventCode": {
+"SAME": [
+"TOA"
+],
+"NationalWeatherService": [
+"TOA"
+]
+},
+"replacedBy": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ad4b43e68d2f73fb19b198f935d81075a0ff126.002.1",
+"replacedAt": "2026-12-15T01:57:00-05:00"
+}
+}
+]
