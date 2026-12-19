@@ -15,7 +15,7 @@ Pages 1, 3 and 4 show the same list (an app has one): app.c fills it for the pag
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(0, os.path.join(os.environ.get('FRUITBASKET') or os.path.join(HERE, '..', 'fruitbasket-v0.3.3-official'), 'sdk', 'layout'))
+sys.path.insert(0, os.path.join(os.environ.get('FRUITBASKET') or os.path.join(HERE, '..', 'fruitbasket-v0.3.4-official'), 'sdk', 'layout'))
 from phonekit import App, look
 from phonekit import picture as P
 from phonekit.look import pt
@@ -28,7 +28,7 @@ TABS = [('Now', 'now'), ('Forecast', 'forecast'), ('Radar', 'radar'), ('Alerts',
 _icon = look.icon
 look.icon = lambda kind: art.tab(kind) if kind in ('now', 'forecast', 'radar', 'alerts') else _icon(kind)
 
-app = App(name='FruitWeather', slug='fruitweather', glyph='APP_ICON_MAP_SMALL', icon=os.path.join(HERE, 'icon.png'), version='0.1.1', author='rigid94',
+app = App(name='FruitWeather', slug='fruitweather', glyph='APP_ICON_MAP_SMALL', icon=os.path.join(HERE, 'icon.png'), version='0.1.2', author='rigid94',
           description='Forecast, rain radar and storm alerts from the National Weather Service. Unofficial.',
           parents={4: 0, 5: 0, 6: 3}, **look.app_args(len(TABS)))
 

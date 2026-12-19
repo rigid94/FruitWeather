@@ -34,7 +34,7 @@ log never holds a place's name or coordinates. Requests carry the User-Agent `Fr
 ## Build
 
 On Windows, in WSL (Ubuntu with clang, the PS5 payload SDK in /opt/ps5-payload-sdk, python3-pil, python3-numpy), with
-FruitBasket v0.3.3's source next to this folder as `fruitbasket-v0.3.3-official` (or `FRUITBASKET=`):
+FruitBasket v0.3.4's source next to this folder as `fruitbasket-v0.3.4-official` (or `FRUITBASKET=`):
 
     wsl -d Ubuntu-24.04 -- sh wsl-build.sh test release check
     wsl -d Ubuntu-24.04 -- sh wsl-build.sh live      # one real request to each server

@@ -11,10 +11,10 @@ APP_SRCS := fetch.c gz.c radar.c chart.c bc7.c $(NET_SRCS)
 # two workers: the radar's pictures never wait behind an alert check; the Radar tab (page 2) is the live page
 APP_CFLAGS := -Wno-unreachable-code-generic-assoc -Inet -Ivendor/bearssl/inc -DPHONE_JOB_WORKERS=2 -DPHONE_JOB_STACK_BYTES=524288 -DPHONE_LIVE_PAGE=2
 APP_LIBS := build/libbearssl.a -lSceNet -lSceRandom
-# FruitBasket's source (its SDK builds the app): the official v0.3.3 clone next to this folder, or FRUITBASKET=
-FRUITBASKET ?= ../fruitbasket-v0.3.3-official
+# FruitBasket's source (its SDK builds the app): the official v0.3.4 clone next to this folder, or FRUITBASKET=
+FRUITBASKET ?= ../fruitbasket-v0.3.4-official
 ifeq ($(wildcard $(FRUITBASKET)/sdk/app.mk),)
-$(error FruitBasket not found at $(FRUITBASKET): git clone --branch v0.3.3 https://github.com/hadobedo/FruitBasket, or set FRUITBASKET=)
+$(error FruitBasket not found at $(FRUITBASKET): git clone --branch v0.3.4 https://github.com/hadobedo/FruitBasket, or set FRUITBASKET=)
 endif
 export FRUITBASKET
 APP_TEST := test-pc
